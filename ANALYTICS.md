@@ -1,0 +1,5 @@
+# Analytics and release checks
+
+GoatCounter records normalized page paths, language displayed, project and publication/media clicks, filters, contact, teaching links and sections visible for at least two seconds (at least half the smaller of viewport/section). Section events are sent once per page load. GoatCounter may deduplicate repeated visits/events in its own session settings. Publication/media event IDs derive from stable link URLs; no link query values or personal data are sent as event names. Language-specific project pages are aggregated by project path. Do not add tracking IDs or personal data to event labels.
+
+Before using statistics, check the production dashboard and browser network requests: open home, switch DE/EN/FR, scroll for two seconds, select a filter, click each project and publication, check contact, mobile keyboard navigation and opt-out. For excluding own visits, see https://www.goatcounter.com/help/skip-dev . No historical events are backfilled. External image requests remain; privacy notice is not a legal review.
