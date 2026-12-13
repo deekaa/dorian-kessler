@@ -17,14 +17,13 @@ const translations = {
       "Persönliche Profilseite von Prof. Dr. Dorian Kessler zu Wirksamkeit, Datenverknüpfung, Predictive Risk Models, generativer KI, Armut, Familie und sozialer Sicherheit.",
     headerLabel: "Hauptnavigation",
     languageLabel: "Sprachen",
-    nav: ["Forschung", "Projekte", "Publikationen", "Profil", "Lehre", "Kontakt"],
+    nav: ["Forschung", "Projekte", "Publikationen", "Lehre", "Kontakt"],
     context: `${makeLink(BFH_LINK, "BFH Soziale Arbeit")} · ${makeLink(
       IORG_LINK,
       "Institut Organisation und Sozialmanagement"
     )}`,
-    lead:
-      "Ich arbeite zu Wirksamkeit sozialer Organisationen, Datenwissenschaft in der Sozialen Arbeit und sozialen Risiken im Zusammenspiel von Armut, Familie, Gesundheit und Sozialpolitik.",
-    profileButton: "Profil",
+    lead: "Ich erforsche die Wirksamkeit sozialer Interventionen und soziale Risiken im Zusammenspiel von Armut, Familie, Gesundheit und Sozialpolitik. Methodisch arbeite ich insbesondere mit verknüpften Registerdaten, kausalen Forschungsdesigns und maschinellem Lernen.",
+    affiliation: "Prof. Dr. · Berner Fachhochschule · Soziale Arbeit",
     projectButton: "Projekte",
     teachingButton: "Lehre",
     teaching: {
@@ -47,16 +46,6 @@ const translations = {
     publicationButton: "Ausgewählte Publikationen",
     portraitAlt: "Porträt von Prof. Dr. Dorian Kessler",
     portraitCaption: "Prof. Dr. Dorian Kessler, BFH Soziale Arbeit",
-    profileKicker: "Profil",
-    profileTitle: "Daten, Wirkung und Soziale Arbeit.",
-    profileText: [
-      `Ich bin als Forscher und Dozent an der ${makeLink(BFH_LINK, "BFH Soziale Arbeit")} und am ${makeLink(
-        IORG_LINK,
-        "Institut Organisation und Sozialmanagement"
-      )} tätig. Ich arbeite mit verknüpften Daten, um Fragen zu Wirksamkeit, Armut, Familie, Gesundheit und Sozialpolitik empirisch zu untersuchen.`,
-      "Verknüpfte Daten sind Datensätze, die datenschutzkonform zusammengeführt werden, etwa Informationen zu Sozialhilfe, Sozialversicherungen, Gesundheit, Erwerbsverläufen, Haushalten oder Familienereignissen. Dadurch werden Übergänge und Belastungen sichtbar, die in einzelnen Datenquellen oft nur teilweise erkennbar sind.",
-      "In diesem Rahmen interessieren mich auch generative KI und Predictive Risk Models: als Werkzeuge, die fachliche Entscheide in der Praxis der Sozialen Arbeit unterstützen können, aber fachlich, ethisch und empirisch geprüft werden müssen. Für Wirkungsfragen nutze ich robuste Designs, die Veränderungen vor und nach einer Intervention oder Reform mit geeigneten Vergleichsgruppen betrachten.",
-    ],
     projectsKicker: "Projekte",
     projectsTitle: "Ausgewählte Projekte entlang von Wirkung, Daten und sozialer Sicherheit.",
     filters: { all: "Alle", wirkung: "Wirkung", ki: "Daten/KI", armut: "Armut/Familie" },
@@ -93,14 +82,13 @@ const translations = {
       "Personal profile of Prof. Dr. Dorian Kessler on impact, linked data, predictive risk models, generative AI, poverty, family and social security.",
     headerLabel: "Main navigation",
     languageLabel: "Languages",
-    nav: ["Research", "Projects", "Publications", "Profile", "Teaching", "Contact"],
+    nav: ["Research", "Projects", "Publications", "Teaching", "Contact"],
     context: `${makeLink(BFH_LINK, "BFH School of Social Work")} · ${makeLink(
       IORG_LINK,
       "Institute for Organisation and Social Management"
     )}`,
-    lead:
-      "My work focuses on the impact of social organisations, data science in social work, and social risks at the intersection of poverty, family, health and social policy.",
-    profileButton: "Profile",
+    lead: "I study the effectiveness of social interventions and social risks at the intersection of poverty, family, health and social policy. My research draws primarily on linked administrative data, causal research designs and machine learning.",
+    affiliation: "Prof. Dr. · Bern University of Applied Sciences · Social Work",
     projectButton: "Projects",
     teachingButton: "Teaching",
     teaching: {
@@ -123,13 +111,6 @@ const translations = {
     publicationButton: "Selected publications",
     portraitAlt: "Portrait of Prof. Dr. Dorian Kessler",
     portraitCaption: "Prof. Dr. Dorian Kessler, BFH School of Social Work",
-    profileKicker: "Profile",
-    profileTitle: "Data, impact and social work.",
-    profileText: [
-      `I work as a researcher and lecturer at the ${makeLink(BFH_LINK, "BFH School of Social Work")} and at the ${makeLink(IORG_LINK, "Institute for Organisation and Social Management")}. I use linked data to study impact, poverty, family, health and social policy empirically.`,
-      "Linked data are datasets that are combined in a privacy-preserving way, for example information on social assistance, social insurance, health, employment histories, households or family events. This makes transitions and burdens visible that often remain only partly observable in individual data sources.",
-      "I am also interested in generative AI and predictive risk models as tools that may support professional decisions in social work practice, but need to be assessed professionally, ethically and empirically. For impact questions, I use robust designs that compare developments before and after an intervention or reform with suitable comparison groups.",
-    ],
     projectsKicker: "Projects",
     projectsTitle: "Selected projects across impact, data and social security.",
     filters: { all: "All", wirkung: "Impact", ki: "Data/AI", armut: "Poverty/Family" },
@@ -166,14 +147,13 @@ const translations = {
       "Page personnelle du Prof. Dr. Dorian Kessler sur les effets, les données liées, les modèles prédictifs de risque, l'IA générative, la pauvreté, la famille et la sécurité sociale.",
     headerLabel: "Navigation principale",
     languageLabel: "Langues",
-    nav: ["Recherche", "Projets", "Publications", "Profil", "Enseignement", "Contact"],
+    nav: ["Recherche", "Projets", "Publications", "Enseignement", "Contact"],
     context: `${makeLink(BFH_LINK, "BFH Travail social")} · ${makeLink(
       IORG_LINK,
       "Institut Organisation et management social"
     )}`,
-    lead:
-      "Mes travaux portent sur les effets des organisations sociales, la science des données en travail social et les risques sociaux à l'intersection de la pauvreté, de la famille, de la santé et de la politique sociale.",
-    profileButton: "Profil",
+    lead: "J’étudie les effets des interventions sociales et les risques sociaux à l’intersection de la pauvreté, de la famille, de la santé et de la politique sociale. Mes recherches s’appuient principalement sur des données de registre liées, des méthodes d’inférence causale et l’apprentissage automatique.",
+    affiliation: "Prof. Dr. · Haute école spécialisée bernoise · Travail social",
     projectButton: "Projets",
     teachingButton: "Enseignement",
     teaching: {
@@ -196,13 +176,6 @@ const translations = {
     publicationButton: "Publications choisies",
     portraitAlt: "Portrait du Prof. Dr. Dorian Kessler",
     portraitCaption: "Prof. Dr. Dorian Kessler, BFH Travail social",
-    profileKicker: "Profil",
-    profileTitle: "Données, effets et travail social.",
-    profileText: [
-      `Je travaille comme chercheur et enseignant à la ${makeLink(BFH_LINK, "BFH Travail social")} et à l'${makeLink(IORG_LINK, "Institut Organisation et management social")}. J'utilise des données liées pour étudier empiriquement les effets, la pauvreté, la famille, la santé et la politique sociale.`,
-      "Les données liées sont des jeux de données réunis dans le respect de la protection des données, par exemple des informations sur l'aide sociale, les assurances sociales, la santé, les parcours professionnels, les ménages ou les événements familiaux.",
-      "Je m'intéresse aussi à l'IA générative et aux modèles prédictifs de risque comme outils pouvant soutenir les décisions professionnelles dans la pratique du travail social, mais qui doivent être évalués sur les plans professionnel, éthique et empirique. Pour les questions d'effet, j'utilise des designs robustes qui comparent les évolutions avant et après une intervention ou une réforme avec des groupes de comparaison appropriés.",
-    ],
     projectsKicker: "Projets",
     projectsTitle:
       "Projets sélectionnés autour des effets, des données et de la sécurité sociale.",
@@ -291,7 +264,7 @@ document.querySelectorAll(".site-nav a").forEach((anchor, index) => {
 });
 
 setText(".lead", t.lead);
-setText('.hero-actions a[href="#profil"]', t.profileButton);
+setText(".hero-affiliation a", t.affiliation);
 setText('.hero-actions a[href="#projekte"]', t.projectButton);
 setText('.hero-actions a[href="#lehre"]', t.teachingButton);
 setText('.hero-actions a[href="#publikationen"]', t.publicationButton);
@@ -301,11 +274,6 @@ if (portraitImageNew) {
   portraitImageNew.alt = t.portraitAlt;
 }
 setText(".portrait figcaption", t.portraitCaption);
-setText("#profil .kicker", t.profileKicker);
-setText("#profil h2", t.profileTitle);
-document.querySelectorAll("#profil .profile-copy p").forEach((paragraph, index) => {
-  paragraph.innerHTML = t.profileText[index] || paragraph.innerHTML;
-});
 
 
 if (t.teaching) {
