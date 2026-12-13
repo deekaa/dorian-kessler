@@ -22,7 +22,7 @@
     if (!id && el.closest(".language-nav")) id = "language-select-" + el.getAttribute("lang");
     const project = el.closest("[data-project]");
     if (!id && project && el.matches("a")) id = "project-external-" + project.dataset.project;
-    if (!id && el.matches("#publikationen a")) id = (el.classList.contains("source-card") ? "publication-media-" : "publication-list-") + linkId(el);
+    if (!id && el.matches("#publikationen a")) id = (el.classList.contains("source-card") ? (el.closest(".publication-columns > div") === document.querySelector(".publication-columns > div") ? "publication-" : "media-") : "publication-list-") + linkId(el);
     if (!id && el.matches("#lehre .text-link")) id = el.href.includes(".pdf") ? "teaching-flyer" : "teaching-transfer";
     if (!id && el.matches(".contact-actions a")) id = el.href.startsWith("mailto:") ? "contact-email" : "contact-" + new URL(el.href).hostname;
     if (!id && el.matches('.site-nav a[href^="#"],.hero-actions a[href^="#"]')) id = "nav-" + el.hash.slice(1);
