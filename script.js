@@ -342,7 +342,7 @@ setText("#projekte h2", t.projectsTitle);
 Object.entries(t.filters).forEach(([key, value]) => {
   setText(`.filter-button[data-filter="${key}"]`, value);
 });
-document.querySelectorAll(".project-card").forEach((card) => {
+document.querySelectorAll(".project-grid .project-card").forEach((card) => {
   const project = t.projects[card.dataset.project];
   if (!project) return;
   card.querySelector(".tag").textContent = project[0];
@@ -381,7 +381,7 @@ document.querySelectorAll(".filter-button").forEach((button) => {
     document.querySelectorAll(".filter-button").forEach((item) => { item.classList.remove("active"); item.setAttribute("aria-pressed", "false"); });
     button.classList.add("active");
     button.setAttribute("aria-pressed", "true");
-    document.querySelectorAll(".project-card").forEach((card) => {
+    document.querySelectorAll(".project-grid .project-card").forEach((card) => {
       const topics = card.dataset.topic || "";
       const visible = filter === "all" || topics.includes(filter);
       card.classList.toggle("is-hidden", !visible);
