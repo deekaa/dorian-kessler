@@ -17,7 +17,7 @@ const translations = {
       "Persönliche Profilseite von Prof. Dr. Dorian Kessler zu Wirksamkeit, Datenverknüpfung, Predictive Risk Models, generativer KI, Armut, Familie und sozialer Sicherheit.",
     headerLabel: "Hauptnavigation",
     languageLabel: "Sprachen",
-    nav: ["Profil", "Projekte", "Lehre", "Publikationen", "Kontakt"],
+    nav: ["Forschung", "Projekte", "Publikationen", "Profil", "Lehre", "Kontakt"],
     context: `${makeLink(BFH_LINK, "BFH Soziale Arbeit")} · ${makeLink(
       IORG_LINK,
       "Institut Organisation und Sozialmanagement"
@@ -93,7 +93,7 @@ const translations = {
       "Personal profile of Prof. Dr. Dorian Kessler on impact, linked data, predictive risk models, generative AI, poverty, family and social security.",
     headerLabel: "Main navigation",
     languageLabel: "Languages",
-    nav: ["Profile", "Projects", "Teaching", "Publications", "Contact"],
+    nav: ["Research", "Projects", "Publications", "Profile", "Teaching", "Contact"],
     context: `${makeLink(BFH_LINK, "BFH School of Social Work")} · ${makeLink(
       IORG_LINK,
       "Institute for Organisation and Social Management"
@@ -166,7 +166,7 @@ const translations = {
       "Page personnelle du Prof. Dr. Dorian Kessler sur les effets, les données liées, les modèles prédictifs de risque, l'IA générative, la pauvreté, la famille et la sécurité sociale.",
     headerLabel: "Navigation principale",
     languageLabel: "Langues",
-    nav: ["Profil", "Projets", "Enseignement", "Publications", "Contact"],
+    nav: ["Recherche", "Projets", "Publications", "Profil", "Enseignement", "Contact"],
     context: `${makeLink(BFH_LINK, "BFH Travail social")} · ${makeLink(
       IORG_LINK,
       "Institut Organisation et management social"
@@ -348,7 +348,7 @@ document.querySelectorAll(".project-card").forEach((card) => {
   card.querySelector(".tag").textContent = project[0];
   card.querySelector("h3").textContent = project[1];
   card.querySelector("p").textContent = project[2];
-  const anchor = card.querySelector("a");
+  const anchor = card.querySelector("a:not(.detail-link)");
   if (anchor) anchor.textContent = card.dataset.project === "wohlen-dashboard" ? t.projectLinks.blog : t.projectLinks.project;
 });
 setText("#publikationen .kicker", t.publicationsKicker);
@@ -378,8 +378,9 @@ setText(".site-footer a", t.top);
 document.querySelectorAll(".filter-button").forEach((button) => {
   button.addEventListener("click", () => {
     const filter = button.dataset.filter;
-    document.querySelectorAll(".filter-button").forEach((item) => item.classList.remove("active"));
+    document.querySelectorAll(".filter-button").forEach((item) => { item.classList.remove("active"); item.setAttribute("aria-pressed", "false"); });
     button.classList.add("active");
+    button.setAttribute("aria-pressed", "true");
     document.querySelectorAll(".project-card").forEach((card) => {
       const topics = card.dataset.topic || "";
       const visible = filter === "all" || topics.includes(filter);
@@ -387,3 +388,18 @@ document.querySelectorAll(".filter-button").forEach((button) => {
     });
   });
 });
+
+// Featured research and localized detail links. Keep stable IDs across languages.
+const featuredProjects = {"foresait":{"tag":["2025–2026 · SNF Spark","2025–2026 · SNSF Spark","2025–2026 · FNS Spark"],"title":["FORESAIT – Forecasting in Social Assistance","FORESAIT – Forecasting in Social Assistance","FORESAIT – Forecasting in Social Assistance"],"intro":["Wie lassen sich Verläufe in der Sozialhilfe mit verknüpften Registerdaten vorhersagen?","How can linked administrative data help forecast trajectories in social assistance?","Comment les données de registre liées permettent-elles de prévoir les parcours dans l’aide sociale ?"],"body":["Das Projekt untersucht, wie maschinelles Lernen fachliche Einschätzungen unterstützen kann. Im Zentrum stehen die Qualität und Fairness der Prognosen sowie ihre praktische Verwendbarkeit. Prognosen sollen die professionelle Urteilsbildung ergänzen, nicht ersetzen.","The project explores how machine learning can support professional assessments. It focuses on predictive quality, fairness and practical usability. Forecasts are intended to complement, not replace, professional judgement.","Le projet examine comment l’apprentissage automatique peut soutenir les évaluations professionnelles. Il met l’accent sur la qualité et l’équité des prévisions ainsi que sur leur utilité pratique. Les prévisions visent à compléter, et non à remplacer, le jugement professionnel."],"url":"https://www.bfh.ch/en/research/research-projects/2025-055-978-126/"},"fokus":{"tag":["2025–2026 · Stadt Biel","2025–2026 · City of Biel","2025–2026 · Ville de Bienne"],"title":["Fokus Arbeit: Messung der Langzeitwirkung","Fokus Arbeit: Measuring long-term impact","Fokus Arbeit : mesure des effets à long terme"],"intro":["Welche langfristigen Wirkungen hat eine Gruppenintervention in der Sozialhilfe?","What are the long-term effects of a group intervention in social assistance?","Quels sont les effets à long terme d’une intervention de groupe dans l’aide sociale ?"],"body":["Die Evaluation untersucht die Entwicklung von Erwerbstätigkeit, Einkommen, Sozialhilfebezug und subjektiven Ressourcen über einen längeren Zeitraum. Ziel ist eine empirische Grundlage für die Beurteilung der Wirksamkeit und für die Weiterentwicklung der Praxis.","The evaluation examines employment, income, social assistance receipt and personal resources over a longer period. The aim is to provide an empirical basis for assessing effectiveness and developing practice.","L’évaluation examine l’emploi, les revenus, le recours à l’aide sociale et les ressources personnelles sur une période prolongée. Elle vise à fournir une base empirique pour évaluer les effets et développer la pratique."],"url":"https://www.bfh.ch/de/forschung/referenzprojekte/fokus-arbeit/"},"ai-survey":{"tag":["2026 · AI Micro Grant BFH","2026 · AI Micro Grant BFH","2026 · AI Micro Grant BFH"],"title":["Befragung KI-Nutzung im Sozialbereich","Survey on AI use in the social sector","Enquête sur l’utilisation de l’IA dans le domaine social"],"intro":["Wie nutzen Fachpersonen im Sozialbereich generative KI?","How do professionals in the social sector use generative AI?","Comment les professionnel·les du domaine social utilisent-ils l’IA générative ?"],"body":["Die Befragung erfasst, wie Fachpersonen generative KI einsetzen, einschätzen und organisatorisch einbetten. Sie soll eine empirische Grundlage für den fachlichen Austausch über Möglichkeiten und Herausforderungen der Technologie schaffen.","The survey examines how professionals use, assess and integrate generative AI into their organisations. It aims to provide an empirical basis for professional discussion about the opportunities and challenges of this technology.","L’enquête examine comment les professionnel·les utilisent, évaluent et intègrent l’IA générative dans leurs organisations. Elle vise à fournir une base empirique pour les échanges sur les possibilités et les défis de cette technologie."]}};
+const languageIndex = ["de","en","fr"].indexOf(lang);
+const extra = [["Forschung","Aktuelle Forschung im Fokus","Aktuelle Forschung","Mehr erfahren","Zum Inhalt","Diese Website verwendet GoatCounter für aggregierte Besuchs- und Interaktionsstatistiken ohne Analyse-Cookies. Die Sprachwahl wird lokal im Browser gespeichert. Extern eingebundene Bilder und Links können Verbindungen zu Drittanbietern herstellen.","Datenschutz bei GoatCounter"],["Research","Current research in focus","Current research","Learn more","Skip to content","This site uses GoatCounter for aggregate visit and interaction statistics without analytics cookies. Language preference is stored locally in the browser. External images and links may connect to third-party providers.","GoatCounter privacy information"],["Recherche","Recherche actuelle","Recherche actuelle","En savoir plus","Aller au contenu","Ce site utilise GoatCounter pour des statistiques agrégées de visites et d’interactions sans cookies d’analyse. La langue choisie est enregistrée localement dans le navigateur. Les images et liens externes peuvent établir des connexions avec des tiers.","Confidentialité chez GoatCounter"]][languageIndex];
+setText("#forschung .kicker",extra[0]);
+setText("#forschung h2",extra[1]);
+setText('.hero-actions a[href="#forschung"]',extra[2]);
+setText(".skip-link",extra[4]);
+setText(".privacy-note span",extra[5]);
+setText(".privacy-note a",extra[6]);
+document.querySelector(".site-nav")?.setAttribute("aria-label",t.headerLabel);
+document.querySelectorAll("[data-featured]").forEach(card=>{const p=featuredProjects[card.dataset.featured];card.querySelector(".tag").textContent=p.tag[languageIndex];card.querySelector("h3").textContent=p.title[languageIndex];card.querySelector("p").textContent=p.intro[languageIndex];});
+document.querySelectorAll("[data-detail]").forEach(a=>{a.href="./projects/"+a.dataset.detail+(lang==="de"?"":"-"+lang)+".html";a.textContent=extra[3];});
+document.querySelectorAll(".language-nav a").forEach(a=>{a.addEventListener("click",()=>{if(location.hash && location.hash!=="#toggle-goatcounter") a.hash=location.hash;});});
