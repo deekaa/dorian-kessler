@@ -1195,3 +1195,6 @@ html { scroll-padding-top: calc(var(--header-height) + 16px); }
 @media (max-width: 920px) { .site-header { position: sticky; gap: 6px; padding: 8px 12px; flex-direction: row; align-items: center; } .site-nav { flex-wrap: nowrap; overflow-x: auto; min-width: 0; gap: 2px; } .site-nav a { white-space: nowrap; padding: 9px 8px; } .language-nav { flex: none; gap: 0; } .language-nav a { padding: 8px 5px; } .hero-grid { grid-template-columns: 1fr; } .hero .portrait img { max-height: 260px; } }
 @media (max-width: 680px) { .featured-grid { grid-template-columns: 1fr; } .hero { padding-top: 24px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.footer-inner { flex-wrap: wrap; align-items: flex-start; }
+.footer-inner > a { white-space: nowrap; }
