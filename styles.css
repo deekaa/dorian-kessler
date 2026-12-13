@@ -1198,3 +1198,7 @@ html { scroll-padding-top: calc(var(--header-height) + 16px); }
 
 .footer-inner { flex-wrap: wrap; align-items: flex-start; }
 .footer-inner > a { white-space: nowrap; }
+
+/* Compact academic profile in the introduction. */
+.hero-affiliation { margin: 0 0 18px; color: var(--muted); font-size: clamp(.95rem, 1.3vw, 1.1rem); line-height: 1.5; }
+.hero-affiliation .inline-link { color: inherit; }
